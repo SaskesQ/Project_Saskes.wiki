@@ -25,3 +25,14 @@ Pagrindinės įgyvendintos techninės užduotys:
 Pilnas ir išsamus techninių užduočių sąrašas(backlog) čia.
 
 ## Architektūra
+
+### Grafinė vartotojo sąsaja
+
+### Grafika
+
+### Žaidimo logika
+
+### Žaidimo taisyklės
+
+## Vartotojo dokumentacija
+Pilną vartotojo dokumentaciją skaitykite čia.
