@@ -20,7 +20,7 @@ Pagrindinės įgyvendintos techninės užduotys:
 * Leisti pasikeisti lentos modelį
 * Leisti pakeisti kalbą
 
-Pilnas ir išsamus techninių užduočių sąrašas(backlog) čia.
+Pilnas ir išsamus techninių užduočių sąrašas(backlog) [čia](https://github.com/SaskesQ/Project_Saskes/wiki/Backlog).
 
 ## Architektūra
 
