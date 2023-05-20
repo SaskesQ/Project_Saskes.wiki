@@ -55,3 +55,26 @@ Visos techninės užduotys:
 * Padaryti karalienės judėjimo logiką
 * Padaryti karalienės kirtimo logiką
 
+**4 Sprintas**
+
+* Sukurti laikmatį, kuris ribotų kiekvieno žaidėjo ėjimų laiką
+* Galimybė pasirinkti LT/EN kalbas
+* Leisti pasirinkti žaidėjui, ar skaičiuoti laiką ėjimų metu
+* Leisti žaidėjui pasirinkti kiek minučių trunka vienas ėjimas(1-5min)
+* Priverstinis kirtimas, jei yra galimybė kirsti(1 dalis)
+* Pabaigti karalienės kirtimo logiką
+* Realizuoti laikmatį aprašant jo logiką
+* Sukurti papildomą langą, kuris atsirastų prieš žaidimą, kuriame būtų galima pasirinkti žaidimo taisykles
+* Išbandyti visus įmanomus kirtimo ir judėjimo variantus, sutvarkyti problemas
+
+**5 Sprintas**
+
+* Meniu sukurti punktą Leaderboard
+* Leaderboard: rodyti kiekvieno žaidusio žaidėjo(pagal vardą) laimėjimų kiekį
+* Sutvarkyti laikmačio laiko pasirinkimo klaidą
+* Pagrindiniame meniu sukurtas punktas "Istorija/History"
+* Istorija/History lange supažindinama su šaškių istorija
+* Leisi daryti daugiau kirtimų, jei paskutinis kirtimas priveda prie dar vieno kirtimo
+* Jeigu yra galimas kirtimas, leisti figūrėlei tik kirsti
+* Grafiškai sutvarkyti laikmačio tekstą
+* Pažymėti galimus kirtimus su figūrėlės apvedimu
