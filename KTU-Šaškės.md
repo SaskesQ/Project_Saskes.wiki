@@ -33,4 +33,4 @@ Pilnas ir išsamus techninių užduočių sąrašas(backlog) čia.
 ### Žaidimo taisyklės
 
 ## Vartotojo dokumentacija
-Pilną vartotojo dokumentaciją skaitykite čia.
+Pilną vartotojo dokumentaciją skaitykite [čia](https://github.com/SaskesQ/Project_Saskes/wiki/Vartotojo-dokumentacija).
