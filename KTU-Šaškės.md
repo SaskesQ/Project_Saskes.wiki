@@ -9,7 +9,7 @@ Projektas kurtas naudojant "Android Studio" kūrimo aplinką ir Java programavim
 
 Pagrindinis projekto techninis reikalavimas - sukurti pilnai funkcionuojantį dviejų asmenų žaidimą, kuris atitiktų visas svarbiausias klasikinio žaidimo "šaškės" taisykles. 
 Pagrindinės įgyvendintos techninės užduotys:
-* Meniu su punktais: Play, 
+* Meniu su punktais: Play, Options, Help, History, Leaderboard, Credits
 * Pradėti žaidimą paspaudus Play
 * Pasirinkti laiką skirta vienam žaidėjui vieno ėjimo metu
 * Nurodyti žaidėjų vardus
