@@ -24,13 +24,9 @@ Pilnas ir išsamus techninių užduočių sąrašas(backlog) [čia](https://gith
 
 ## Architektūra
 
-### Grafinė vartotojo sąsaja
+### Apibūdinimas
 
-### Grafika
-
-### Žaidimo logika
-
-### Žaidimo taisyklės
+### UML 
 
 ## Vartotojo dokumentacija
 
