@@ -1,10 +1,13 @@
 ## Kūrėjai
+
 Projekto autoriai Kauno Technologijos Universiteto, Informatikos Inžinerijos, IFIN-1/1 grupės studentai: Rokas Petkus, Matas Vazbys, Joris Kviesulaitis, Matas Kuvikas.
 
 ## Projekto aprašymas
+
 KTU Šaškės - tai klasikinio stalo žaidimo "šaškės" versija, skirta Android operacinės sistemos mobiliesiems įrenginiams. Šį žaidimą galima žaisti dviese vienu metu, naudojant vieną įrenginį. Žaidime taikomos taisyklės yra tokios pat, kaip ir tradiciniame "šaškių" žaidime. 
 
 ## Techninis aprašymas
+
 Projektas kurtas naudojant "Android Studio" kūrimo aplinką ir Java programavimo kalbą. Projekto valdymui, komandos darbui naudota "Jira", bendravimui "Discord".
 
 Pagrindinis projekto techninis reikalavimas - sukurti pilnai funkcionuojantį dviejų asmenų žaidimą, kuris atitiktų visas svarbiausias klasikinio žaidimo "šaškės" taisykles. 
@@ -26,7 +29,11 @@ Pilnas ir išsamus techninių užduočių sąrašas(backlog) [čia](https://gith
 
 ### Apibūdinimas
 
+Atidarius programą yra inicializuojama MainActivity() klasė. Ši klasė atvaizduoja pagrindinį menių iš kurio galima toliau judėti po programą. Paspaudus Options mygtuką, vykdoma OptionsActivity() klasė, kurioje matomi pagrindiniai žaidimo nustatymai, galima pasirinkti lentos modelį. Pasirinkus Help mygtuką - inicializuojama HelpActivity() klasė, kurioje naudotojas gali pamatyti padėsiančia informaciją. Paspaudus History mygtuką programa pradeda vykdyti HistoryActivity() klasę, kuri atidaro naują langą, kuriame vartotojas mato istoriją apie šį tradicinį žaidimą. Pasirinkus Leaderboard mygtuką programa inicializuoja LeaderboardActivity() klasę, kuri sukuria PlayerScoreManager objektą, kuris sukuria PlayerScore objektą, tam kad būtų galima atvaizduoti žaidėjų rezultatus lentelėje. PlayScoreManager objektas taip pat sukuriamas ir PlayActivity() klasėje, tam, kad galėtų atnaujinti žaidėjus ir jų laimėjimų kiekį, t.y. pridėti naują objektą į lentelę ar atnaujinti informaciją apie esama. Meniu pasirinkus Credits mygtuką, vykdoma CreditsActivity() klasė, kuri atvaizduoja informaciją apie programėlės kūrėjus. Pasirinkus pagrindinį mygtuką Play, inicializuojama PlayActivity() klasė, kuri kaip ir minėta ankščiau sukuria objektą PlayScoreManager, tam kad galėtų pridėti ar atnaujinti informaciją apie žaidėjų pasiekimus. Ši klasė taip pat aktyvuoja BoardLogic() klasę, kuri vykdo visus pagrindinius ir svarbiausius veiksmus žaidimo metu. BoardLogic() klasė išplečia PlayActivity() klasę. BoardLogic() klasė kviečiama iš PlayActivity() klasės kas kart, kai pasirenkama figūrėlė.
+
 ### UML 
+
+![Saskes_UML-Final](https://github.com/SaskesQ/Project_Saskes/assets/125860199/db5bee1b-e38c-40c6-937d-776c6acfa47d)
 
 ## Vartotojo dokumentacija
 
@@ -82,7 +89,3 @@ Pasirinkus meniu punktą Leaderboard, rodoma žaidusių žaidėjų vardai bei j�
 <img src="https://github.com/SaskesQ/Project_Saskes/assets/49096229/6d803b89-0ff1-427d-80e4-6399a796a514" width="150" height="300">
 
 Pasirinkus Credits, parodoma programėlės kūrėjų informacija.
-
-
-
-
