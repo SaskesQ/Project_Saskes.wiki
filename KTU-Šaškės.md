@@ -35,6 +35,10 @@ Atidarius programą yra inicializuojama MainActivity() klasė. Ši klasė atvaiz
 
 ![Saskes_UML-Final](https://github.com/SaskesQ/Project_Saskes/assets/125860199/db5bee1b-e38c-40c6-937d-776c6acfa47d)
 
+## Testavimas
+
+![image](https://github.com/SaskesQ/Project_Saskes/assets/125860199/a7d5054b-cd40-477d-8a89-8859103b1e68)
+
 ## Vartotojo dokumentacija
 
 Atsidarius žaidimą, matomas pagrindinis meniu tituliniame puslapyje.
