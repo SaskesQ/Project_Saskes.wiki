@@ -37,7 +37,7 @@ Atidarius programą yra inicializuojama MainActivity() klasė. Ši klasė atvaiz
 
 ## Testavimas
 
-![image](https://github.com/SaskesQ/Project_Saskes/assets/125860199/a7d5054b-cd40-477d-8a89-8859103b1e68)
+![image](https://github.com/SaskesQ/Project_Saskes/assets/125860199/de540cdd-9d90-46ed-a129-f69744d60db0)
 
 ## Vartotojo dokumentacija
 
